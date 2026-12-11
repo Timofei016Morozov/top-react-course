@@ -1,4 +1,6 @@
 function PrimeJsxRunningCode() {
-  return <div>024. PrimeJsxRunningCode</div>;
+  const num = 4;
+
+  return <div>result: {Math.sqrt(num)}</div>;
 }
 export default PrimeJsxRunningCode;
